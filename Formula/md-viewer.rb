@@ -9,23 +9,23 @@ class MdViewer < Formula
   # would pull in Homebrew's whole webkitgtk stack instead of the system one.
   on_macos do
     on_arm do
-      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.5/md-viewer_0.1.5_darwin_arm64.tar.gz"
-      sha256 "3bee3584114e680829178b6f2145d86df956e5ccb66da843fd8d727d39236bf1"
+      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.6/md-viewer_0.1.6_darwin_arm64.tar.gz"
+      sha256 "d9cef5983e909e62bd0b65cc492e8e2c089ef39b5efad0b462ec82259f57db19"
     end
     on_intel do
-      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.5/md-viewer_0.1.5_darwin_amd64.tar.gz"
-      sha256 "175d9cca2df32a1225b75f5a02853ba96f70d78403c6a14f17a0779a849597ce"
+      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.6/md-viewer_0.1.6_darwin_amd64.tar.gz"
+      sha256 "7d57753759155bbd72b48698fc1d38f8f51a1bb08206034f7a364466376455e7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.5/md-viewer_0.1.5_linux_arm64.tar.gz"
-      sha256 "e41ad3ef9f579d87aedf22df35fadacc32de097aba078ca829430c6cbdbe8354"
+      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.6/md-viewer_0.1.6_linux_arm64.tar.gz"
+      sha256 "bb9368b9fb5cc6ed9e3de632ce89a5dbebc1c7a529e5633f740c3fafda4f23c7"
     end
     on_intel do
-      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.5/md-viewer_0.1.5_linux_amd64.tar.gz"
-      sha256 "b9b2fee00658e0333e9a7e81879ac2628f45c9ef0ac0264c82222fc12c19bfe7"
+      url "https://github.com/vukasin-nikodijevic/markdown-viewer/releases/download/v0.1.6/md-viewer_0.1.6_linux_amd64.tar.gz"
+      sha256 "1b9f57fa4b49c6d080802913af54584a050ce34c8949ab66fa1d3dc126b3ec98"
     end
   end
 
